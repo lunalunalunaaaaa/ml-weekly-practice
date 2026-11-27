@@ -1,0 +1,4 @@
+﻿configuration,feature_space,k,weights,metric,tn,fp,fn,tp,f1_positive,row107_votes0,row107_votes1,row107_prediction
+raw_k7,raw,7,uniform,euclidean,10,4,4,6,0.6,5,2,0
+standardized_k7,standardized,7,uniform,euclidean,11,3,0,10,0.8695652173913043,3,4,1
+standardized_k1,standardized,1,uniform,euclidean,10,4,1,9,0.782608695652174,1,0,0
