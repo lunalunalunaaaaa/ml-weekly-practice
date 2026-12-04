@@ -1,0 +1,10 @@
+|--- alcohol <= 12.43
+|   |--- proline <= 505.00
+|   |   |--- class: 0
+|   |--- proline >  505.00
+|   |   |--- class: 0
+|--- alcohol >  12.43
+|   |--- proline <= 412.50
+|   |   |--- class: 0
+|   |--- proline >  412.50
+|   |   |--- class: 1
