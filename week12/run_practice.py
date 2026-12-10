@@ -104,7 +104,7 @@ def main():
                 "validation_f1": float(f1_score(y_val, predictions, zero_division=0)),
             })
     save_csv("comparison.csv", comparison)
-    print("\n模型                      第107行正类概率    预测类别    验证F1")
+    print("\n模型                      第107行正类概率1 111   预测类别    验证F1")
     for record in comparison:
         print(f"{record['model']:<22} {record['sample_probability_class1']:.6f}"
               f"          {record['sample_prediction']}        {record['validation_f1']:.6f}")
