@@ -32,3 +32,6 @@
 - `week10/`：双头注意力参数对照、因果遮罩与单层 Transformer 编码器训练
 
 - `week11/`：Wine 二分类、逻辑回归阈值比较、SVM 边界对照、KNN 尺度与邻居数比较
+
+- [week13](week13/README.md) 灯牌卷积与 MNIST 数字 3、5、8 三分类
+- [week14](week14/README.md) 走廊 Q 值更新与 FrozenLake 寻路
